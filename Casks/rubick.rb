@@ -1,9 +1,9 @@
 cask "rubick" do
   arch arm: "aarch64", intel: "x64"
 
-  version "5.3.0"
-  sha256 arm:   "4fcb1ed4e186684a359e8295b321302c164ee861d23bc2b2f103bd1bf3808731",
-         intel: "34a36c1e278466840947b4e125670cd4ef754d8b2aa6b5f0aa5724571bfaeafd"
+  version "5.4.0"
+  sha256 arm:   "f0da35aed23d7579e547432ddcca81e4bae593583da18d1908385e444bdd330f",
+         intel: "59e746f90f109fc672658c8d6574948eec880b187fcf917271676194970c0ea9"
 
   url "https://github.com/Dudude-bit/rubick/releases/download/v#{version}/Rubick_#{version}_#{arch}.dmg",
       verified: "github.com/Dudude-bit/rubick/"
